@@ -2,19 +2,19 @@
 
 ## 1. Research Papers
 
-### Example Paper 1
+### Paper 1
 - **Type of Content**: Research Paper
-- **Link**: [Example Paper 1](https://example.com/paper1)
-- **Name**: Advances in AI Research
-- **Quick Description**: This paper discusses recent advancements in artificial intelligence, covering various breakthroughs and their implications.
-- **Should everyone read it?**: Yes, especially if you're interested in staying updated with cutting-edge AI technology.
+- **Link**: https://link.springer.com/article/10.1007/s10614-020-09986-. 
+- **Name**: Intertemporal Similarity of Economic Time Series: An Application of Dynamic Time Warping
+- **Quick Description**: The paper *"Intertemporal Similarity of Economic Time Series: An Application of Dynamic Time Warping"* demonstrates the use of Dynamic Time Warping (DTW) to analyze economic time series, focusing on state-level U.S. GDP data around the Great Recession. Unlike traditional methods, DTW allows for flexible temporal alignment, capturing dynamic lead-lag relationships across business cycles. The authors adapt DTW to calculate similarities based on growth rates rather than absolute values, making it suitable for economic analysis. They apply DTW-based clustering to group U.S. states by their recession and recovery patterns, showing diverse economic responses. The study suggests DTW as a valuable tool for exploring dynamic temporal relationships in economic data.
+- **Should everyone read it?**: 
 
-### Example Paper 2
+### Paper 2
 - **Type of Content**: Research Paper
-- **Link**: [Example Paper 2](https://example.com/paper2)
-- **Name**: Quantum Computing and Its Applications
-- **Quick Description**: An overview of quantum computing concepts and real-world applications in fields like cryptography and optimization.
-- **Should everyone read it?**: Recommended for those interested in emerging tech beyond traditional computing.
+- **Link**: https://www.sciencedirect.com/science/article/pii/S0952197614003078
+- **Name**: Fuzzy clustering of time series data using dynamic time warping distance
+- **Quick Description**: The paper *"Fuzzy Clustering of Time Series Data Using Dynamic Time Warping Distance"* explores methods for clustering time series based on shape similarity using Dynamic Time Warping (DTW). Traditional clustering techniques struggle with time series data due to challenges in computing averages with DTW, which aligns data with temporal flexibility. The authors propose three approaches: a modified Fuzzy C-Means (FCM) with DTW-based averaging, a Fuzzy C-Medoids method using medoids as cluster centers, and a hybrid approach combining both. Through experiments on datasets, the study finds that the hybrid approach often yields superior results in capturing shape-based clusters. This work highlights DTW's potential for more accurate clustering of time series data in various applications.
+- **Should everyone read it?**:
 
 ## 2. Articles
 
