@@ -16,6 +16,17 @@
 - **Quick Description**: The paper *"Fuzzy Clustering of Time Series Data Using Dynamic Time Warping Distance"* explores methods for clustering time series based on shape similarity using Dynamic Time Warping (DTW). Traditional clustering techniques struggle with time series data due to challenges in computing averages with DTW, which aligns data with temporal flexibility. The authors propose three approaches: a modified Fuzzy C-Means (FCM) with DTW-based averaging, a Fuzzy C-Medoids method using medoids as cluster centers, and a hybrid approach combining both. Through experiments on datasets, the study finds that the hybrid approach often yields superior results in capturing shape-based clusters. This work highlights DTW's potential for more accurate clustering of time series data in various applications.
 - **Should everyone read it?**:
 
+### Paper 3:
+- **Type of Content**: Research Paper
+- **Link**: https://www.witpress.com/elibrary/wit-transactions-on-information-and-communication-technologies/41/18900
+- **Name**: Novel Pruning Based Hierarchical Agglomerative Clustering For Mining Outliers In Financial Time Series
+- **Quick Description**: The paper titled **"Novel pruning based hierarchical agglomerative clustering for mining outliers in financial time series"** by D. Wang, P. J. Fortier, and H. E. Michel explores a specialized approach for detecting similarities and outliers within high-dimensional financial time series data. The main problem addressed involves the difficulty of finding similarities in such data, where traditional methods, such as Euclidean distance, often fall short due to the varying baselines and scales of financial instruments.
+
+The authors propose a customized Hierarchical Agglomerative Clustering (HAC) algorithm that incorporates a pruning condition to enhance the efficiency of clustering in high-dimensional space. To prepare financial time series data for clustering, the methodology involves vertical dimension reduction through an Attribute Selection algorithm and horizontal reduction using a Piecewise Linear Representation (PLR) based Segmentation algorithm. A unique similarity measurement is defined in the study, taking into account amplitude changes, trend similarities, and weighted contributions from selected attributes. Additionally, a time value concept is introduced in the similarity calculations, emphasizing that more recent data is more influential and relevant for decision-making, reflecting a practical approach used in financial analysis.
+
+The researchers conducted experiments using 15 years of historical data from the S&P 500, which included various attributes such as pricing data, fundamental financial metrics, and economic indicators. The results demonstrated that the proposed method effectively identifies similarities and outliers in large, high-dimensional datasets.
+
+In their conclusion, the authors highlight the significant contributions of their work, including the novel similarity measurement and the tailored HAC algorithm designed for financial data. They suggest that this approach provides a strong foundation for further developments, such as adapting the algorithm for dynamic and real-time data analysis. This study offers a valuable resource for those interested in advanced data mining techniques within computational finance, particularly for applications involving outlier detection and clustering in large-scale financial time series databases.
 ## 2. Articles
 
 ### Example Article 1
