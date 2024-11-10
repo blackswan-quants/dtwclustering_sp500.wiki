@@ -21,6 +21,12 @@
 - **Link**: https://www.witpress.com/elibrary/wit-transactions-on-information-and-communication-technologies/41/18900
 - **Name**: Novel Pruning Based Hierarchical Agglomerative Clustering For Mining Outliers In Financial Time Series
 - **Quick Description**: The paper **"Novel pruning based hierarchical agglomerative clustering for mining outliers in financial time series"** by D. Wang, P. J. Fortier, and H. E. Michel addresses the challenge of detecting similarities and outliers in high-dimensional financial data, where traditional methods like Euclidean distance are insufficient. The authors introduce a customized Hierarchical Agglomerative Clustering (HAC) algorithm with a pruning condition to enhance efficiency and accuracy. The method uses dimension reduction techniques and a unique similarity measurement that emphasizes recent data, aligning with practical financial analysis. Experiments with 15 years of S&P 500 data, including various financial attributes, showed the algorithm's effectiveness in identifying similarities and outliers. The study contributes a novel similarity metric and an advanced HAC approach, suggesting potential for real-time data applications and providing valuable insights for computational finance tasks involving clustering and outlier detection.
+
+### Paper 4:
+- **Type of content**: Research Paper
+- **Link**: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9263123&tag=1
+- **Name**: A Practical Evaluation of Dynamic Time Warping in Financial Time Series Clustering
+- **Quick Description**: This study evaluates the effectiveness of using Dynamic Time Warping (DTW) versus Euclidean distance in clustering financial time-series data. By applying hierarchical clustering to two different datasets—one heterogeneous (Indonesia Sharia Stock Index, ISSI) and one homogeneous (Jakarta Islamic Index, JII)—the research assesses clustering quality through Silhouette index and processing time. The findings reveal that while DTW provides superior pattern recognition, Euclidean distance performs comparably with faster computation. The study highlights the trade-off between accuracy and computational efficiency, suggesting that Euclidean distance may be preferable when speed is critical without significant loss in clustering quality.
 ## 2. Articles
 
 ### Example Article 1
